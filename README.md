@@ -1,63 +1,89 @@
-# 👋 Hi, I’m Dhanraj
+# Hi, I'm Dhanraj Mohanraj 👋
 
-🚀 Frontend Developer | React.js | Product-Focused Engineer  
+### Senior Frontend Engineer | React | TypeScript | JavaScript
 
-I’m a frontend developer with **5+ years of experience** building scalable, user-centric web applications.  
-I enjoy working close to product requirements and translating them into clean, maintainable UI systems.
+Frontend Engineer with **5+ years of experience** building scalable, customer-facing web applications and frontend platforms.
 
----
+Currently working as an **SDE 2 at Comcast**, contributing to Sky UK's broadband journeys, micro-frontends, shared UI components and checkout integrations.
 
-## 🧠 About Me
-
-- 💻 Strong in **React.js, JavaScript, HTML, CSS**
-- 🧩 Comfortable breaking down complex UI problems into reusable components
-- 🏗️ Focused on writing readable, maintainable, and performance-aware code
-- 📈 Actively strengthening:
-  - Data Structures & Algorithms  
-  - System design fundamentals  
-  - Engineering best practices
-- 🌱 Value consistency, clarity, and continuous improvement
+I enjoy solving complex frontend problems, building reusable solutions, improving engineering quality and translating product requirements into reliable user experiences.
 
 ---
 
-## 🛠 Tech Stack
+### 💼 Professional Experience
 
-**Frontend**
-- React.js
-- JavaScript (ES6+)
-- HTML5, CSS3
+**Comcast — Software Development Engineer 2**
+- Building and maintaining customer-facing broadband journeys for Sky UK.
+- Developing reusable React components and utilities across micro-frontend applications.
+- Contributing to frontend platform improvements, GraphQL integrations and shared checkout experiences.
+- Implemented product sorting and preselection functionality, contributing to measurable product mix improvements.
+- Reviewed **150+ pull requests across five repositories**, helping maintain engineering quality and consistency.
+
+**Aequalis Software Solutions — MERN Stack Developer**
+- Developed React applications across DeFi, NFT and Web3 products.
+- Integrated REST APIs, wallet connectivity and blockchain-related functionality.
+- Implemented Stripe-hosted checkout and payment workflows.
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend Development**
+- JavaScript (ES6+), TypeScript
+- React.js, Next.js, Redux
+- HTML5, CSS3, SCSS
+
+**Architecture & Engineering**
+- Micro-frontends
+- Component Libraries & Design Systems
+- Frontend Architecture
+- Feature Flags & A/B Testing
+- Web Performance & Accessibility
+
+**APIs & Integration**
+- GraphQL
 - REST APIs
+- Node.js
 
-**Tools & Workflow**
+**Testing & Quality**
+- Jest
+- React Testing Library
+- Playwright
+
+**Tools & Delivery**
 - Git & GitHub
-- VS Code
 - Chrome DevTools
-- Agile / Jira workflows
+- CI/CD
+- Octopus Deploy
+- Concourse CI
+- Agile / SAFe
 
 ---
 
-## 📌 Current Focus
+### 🎯 Currently Focusing On
 
-- Deepening React fundamentals (hooks, patterns, performance)
-- Solving DSA problems with real-world reasoning
-- Building projects that reflect product thinking
-- Improving technical communication and code reviews
-
----
-
-## 📊 GitHub Philosophy
-
-- Clean commits over noisy activity
-- Learning in public
-- Code that explains itself
-
-> “Progress comes from showing up every day.”
+- Deepening JavaScript and TypeScript fundamentals.
+- Advanced React patterns, rendering and performance.
+- Data Structures & Algorithms.
+- Frontend System Design and scalable architecture.
+- Engineering best practices, testing and technical communication.
 
 ---
 
-## 📫 Let’s Connect
+### 🏆 Achievements
 
-- 💼 LinkedIn: https://www.linkedin.com/in/dhanraj-m/
-- 📧 Email: dhanraj.m.dev@gmail.com
+- 🥇 Hi-Five Award — 3x
+- 🏆 Champ Award — 2x
+- 🥈 AI Learning 2026 — First Runner-Up (Team)
+- 🥇 ETH India 2022 — Winning Team
 
-⭐ If you find my work useful, feel free to star or fork!
+---
+
+### 📫 Let's Connect
+
+- LinkedIn: [linkedin.com/in/dhanraj-m](https://www.linkedin.com/in/dhanraj-m)
+- Email: [dhanraj.m.dev@gmail.com](mailto:dhanraj.m.dev@gmail.com)
+
+---
+
+*Building reliable interfaces, solving meaningful problems, and continuously improving as an engineer.*
